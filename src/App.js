@@ -1,25 +1,25 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react'
+import Company from'./components/company/Company.js'
+import'./App.css'
 
-function App() {
+const App = () => {
+
+  const departments=['Engineering','HR','Sales']
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      <h2 className='som'>props</h2>
+        <div className='com'>
+      <Company  CompanyName="Google" details="you can search for anything" departments={departments}      />
+      <Company CompanyName="YouTube" details="you can search for vedios" departments={departments}  />
+      </div>
+      <div className='com'>
+      <Company CompanyName="Meta" details="you can see soacial media platform"departments={departments}    />
+      <Company><h4>"Hello"</h4></Company>
+       </div>
     </div>
-  );
+  )
 }
 
-export default App;
+export default App
+
